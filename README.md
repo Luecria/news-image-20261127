@@ -8,7 +8,7 @@ A newspaper front page summarising 27 November 2026 in a single image: 49 storie
 
 ## Layout
 
-Stories use a 13pt font in three justified columns, all ending 8px above the footer rule. Red CLAIM tags identify unconfirmed reports. The renderer trims the two lead decks to two lines each.
+Stories use a 13pt font in three justified columns, all ending 8px above the footer rule. Red CLAIM tags identify unconfirmed reports. The renderer trims the two lead decks to two lines each. The three lead stories cover the Kuwait drone strike, the EU budget deadlock, and the Kyiv missile strikes.
 
 `main.py` is the program/v1 entry point. It copies `entry.png` to `/output/entry.png`.
 

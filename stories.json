@@ -1,0 +1,294 @@
+{
+  "date": "27 November 2026",
+  "title": "THE WORLD",
+  "leads": [
+    {
+      "claim": true,
+      "deck": "Two technicians for Rheinmetall's Italian unit dead; Rome blames Tehran, which denies any role; Kuwait says it downed the drone.",
+      "headline": "Two Italians killed in Kuwait strike; Italy blames Iran",
+      "kicker": "KUWAIT",
+      "source": "BBC"
+    },
+    {
+      "claim": false,
+      "deck": "Leaders split over a $49bn loan for Kyiv and the 2028–2034 budget; the emergency summit ends with red lines held.",
+      "headline": "EU summit deadlocks on €1.76tn budget and Ukraine loan",
+      "kicker": "BRUSSELS",
+      "source": "Al Jazeera"
+    },
+    {
+      "claim": false,
+      "deck": "At least three killed overnight as strikes hit homes and civilian sites in Kyiv and Kharkiv.",
+      "headline": "Russian missiles and 100 drones hit Kyiv and Kharkiv",
+      "kicker": "KYIV",
+      "source": "Reuters"
+    }
+  ],
+  "sections": [
+    {
+      "name": "NORTH AMERICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Thanksgiving storm floods US, grounds flights, cuts power to 900,000",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Macy's postpones 100th Thanksgiving parade in severe weather",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Trump demands probe of GDP figures released before midterms",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "US proposes tariffs on 14 partners; China faces 20% rate",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Army blows up 4,500kg of old explosives at Iowa plant",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Nvidia falls 3.9% as AI sell-off drags Wall Street",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Pregnant inmate escapes in prison van after clinic visit",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "California warns of flooding as king tides peak",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "EUROPE",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Zelensky: US too focused on Middle East, soft on Russia",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Zelensky questions 'strange' Trump–Putin friendship",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Britain calls up reservists for first time since Cold War",
+          "source": "Times of India"
+        },
+        {
+          "claim": false,
+          "headline": "UK to pay fee to deliver post-Brexit EU deals",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Depardieu to stand trial over alleged 2018 rape",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Spain votes Sunday with right ahead, Vox eyeing power",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Ukraine drone strike kills five in occupied Zaporizhzhia",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Tanker with 7,000 tonnes of diesel sinks off Ibiza, one dead",
+          "source": "BBC"
+        }
+      ]
+    },
+    {
+      "name": "MIDDLE EAST",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Houthis strike Saudi Red Sea ports as attacks escalate",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "One killed as attack hits Saudi Jazan refinery",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Israeli strike kills Hamas official, wife and children",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Israeli strikes kill 10 in Gaza despite ceasefire",
+          "source": "AP"
+        },
+        {
+          "claim": false,
+          "headline": "Winter rains threaten 1,000 Gaza shelter sites",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Pakistan, Saudi and Turkey meet in Islamabad on defence pact",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Qatar and Egypt discuss Gaza ceasefire and security",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Houthis advance to within 60km of Aden",
+          "source": "AP"
+        }
+      ]
+    },
+    {
+      "name": "AFRICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "RSF drone strikes kill 19 in Sudan's Blue Nile state",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "DR Congo Ebola cases pass 12,000 as war disrupts response",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Kenya court halts US-backed Ebola quarantine site",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Guinea orders capital clean-up after deadly dump collapse",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Ramaphosa wins court bid to end impeachment threat",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Cheaper HIV prevention jab reaches Africa",
+          "source": "BBC"
+        },
+        {
+          "claim": true,
+          "headline": "More than 300 Russians killed backing Mali's junta",
+          "source": "Guardian"
+        }
+      ]
+    },
+    {
+      "name": "LATIN AMERICA",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Argentina bars central bank from printing money",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Mexico seeks US talks over suspected SpaceX debris",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Teen's death raises questions over Colombia crackdown",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "US and Qatar to help Venezuela clear bank arrears",
+          "source": "Reuters"
+        }
+      ]
+    },
+    {
+      "name": "ASIA-PACIFIC",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Myanmar defies parts of ICJ genocide ruling",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Nine hurt, three critical, in Bangkok refinery blast",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "13 dead, 13 missing in flooded Indonesia gold mine",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Duterte's ICC trial to open on Monday",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "NZ coalition falls one seat short of majority",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Australia orders LNG exporters to keep 20% at home",
+          "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Kim vows more nuclear weapons, spurns Trump offer",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Hasina's planned return puts Bangladesh on edge",
+          "source": "Reuters"
+        }
+      ]
+    },
+    {
+      "name": "WORLD",
+      "stories": [
+        {
+          "claim": false,
+          "headline": "Senegal confirmed AFCON champions after CAS ruling",
+          "source": "Al Jazeera"
+        },
+        {
+          "claim": false,
+          "headline": "Sinner out of Australian Open 2027 with knee injury",
+          "source": "Daily Jagran"
+        },
+        {
+          "claim": false,
+          "headline": "No sanctions in Cricket Australia sandpapergate probe",
+          "source": "BBC"
+        }
+      ]
+    }
+  ]
+}

@@ -6,6 +6,10 @@
 
 A newspaper front page summarising 27 November 2026 in a single image: 49 stories, 7 regions, with unconfirmed reports labelled CLAIM. The approved image is `entry.png`.
 
+## Layout
+
+Stories use a 13pt font in three justified columns, all ending 8px above the footer rule. Red CLAIM tags identify unconfirmed reports. The renderer trims the two lead decks to two lines each.
+
 `main.py` is the program/v1 entry point. It copies `entry.png` to `/output/entry.png`.
 
 The [CLAIM] labels mark unconfirmed reports: the attribution of the Kuwait drone strike to Iran (Italy blames Tehran, which denies any role), and the report of more than 300 Russians killed backing Mali's junta.

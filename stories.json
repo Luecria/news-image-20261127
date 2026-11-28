@@ -3,25 +3,25 @@
   "title": "THE WORLD",
   "leads": [
     {
-      "claim": true,
-      "deck": "Two technicians for Rheinmetall's Italian unit dead; Rome blames Tehran, which denies any role; Kuwait says it downed the drone.",
-      "headline": "Two Italians killed in Kuwait strike; Italy blames Iran",
       "kicker": "KUWAIT",
-      "source": "BBC"
+      "headline": "Kuwait strike kills two Italians; Iran denies blame",
+      "deck": "Two technicians dead; Rome blames Tehran, which denies a role.",
+      "source": "BBC",
+      "claim": true
     },
     {
-      "claim": false,
-      "deck": "Leaders split over a $49bn loan for Kyiv and the 2028–2034 budget; the emergency summit ends with red lines held.",
-      "headline": "EU summit deadlocks on €1.76tn budget and Ukraine loan",
       "kicker": "BRUSSELS",
-      "source": "Al Jazeera"
+      "headline": "EU talks stall on budget and €45bn Ukraine loan",
+      "deck": "12+ hours: no budget deal; 24 states back €45bn loan.",
+      "source": "AP",
+      "claim": false
     },
     {
-      "claim": false,
-      "deck": "At least three killed overnight as strikes hit homes and civilian sites in Kyiv and Kharkiv.",
-      "headline": "Russian missiles and 100 drones hit Kyiv and Kharkiv",
       "kicker": "KYIV",
-      "source": "Reuters"
+      "headline": "Russia launches 155 drones; Ukraine downs 110",
+      "deck": "155 drones launched; 110 downed; 27 sites hit.",
+      "source": "Reuters",
+      "claim": false
     }
   ],
   "sections": [
@@ -30,43 +30,48 @@
       "stories": [
         {
           "claim": false,
-          "headline": "Thanksgiving storm floods US, grounds flights, cuts power to 900,000",
+          "headline": "US Thanksgiving storm floods areas, grounds flights; 900,000 lose power",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Macy's postpones 100th Thanksgiving parade in severe weather",
+          "headline": "Severe weather delays Macy's 100th Thanksgiving parade",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Trump demands probe of GDP figures released before midterms",
+          "headline": "Trump seeks inquiry into pre-midterm GDP figures",
           "source": "Reuters"
         },
         {
           "claim": false,
-          "headline": "US proposes tariffs on 14 partners; China faces 20% rate",
+          "headline": "US plans tariffs for 14 partners; 20% rate for China",
           "source": "Reuters"
         },
         {
           "claim": false,
-          "headline": "Army blows up 4,500kg of old explosives at Iowa plant",
+          "headline": "Army detonates 4,500kg of old explosives at Iowa plant",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Nvidia falls 3.9% as AI sell-off drags Wall Street",
+          "headline": "Nvidia loses 3.9% as AI sell-off weighs on Wall Street",
           "source": "Reuters"
         },
         {
           "claim": false,
-          "headline": "Pregnant inmate escapes in prison van after clinic visit",
+          "headline": "Pregnant prisoner flees in prison van after clinic visit",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "California warns of flooding as king tides peak",
+          "headline": "California issues flood warning as king tides peak",
           "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Hackers break into US Air Force Cloud One platform",
+          "source": "Reuters"
         }
       ]
     },
@@ -75,43 +80,53 @@
       "stories": [
         {
           "claim": false,
-          "headline": "Zelensky: US too focused on Middle East, soft on Russia",
+          "headline": "Zelensky says US fixates on Middle East, goes easy on Russia",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Zelensky questions 'strange' Trump–Putin friendship",
+          "headline": "Zelensky queries 'strange' Trump–Putin friendship",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Britain calls up reservists for first time since Cold War",
+          "headline": "Britain calls reservists up for first time since Cold War",
           "source": "Times of India"
         },
         {
           "claim": false,
-          "headline": "UK to pay fee to deliver post-Brexit EU deals",
+          "headline": "UK faces fee to implement post-Brexit EU deals",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Depardieu to stand trial over alleged 2018 rape",
+          "headline": "Depardieu faces trial over alleged rape in 2018",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Spain votes Sunday with right ahead, Vox eyeing power",
+          "headline": "Spain votes Sunday; right leads as Vox eyes power",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Ukraine drone strike kills five in occupied Zaporizhzhia",
+          "headline": "Ukrainian drone strike kills five in occupied Zaporizhzhia",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Tanker with 7,000 tonnes of diesel sinks off Ibiza, one dead",
+          "headline": "Diesel tanker sinks off Ibiza: 7,000 tonnes aboard, one dead",
           "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "UK net migration drops to 77,000, lowest since 1997",
+          "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "24-hour Tube walkout stops seven London lines",
+          "source": "Daily Mail"
         }
       ]
     },
@@ -120,42 +135,42 @@
       "stories": [
         {
           "claim": false,
-          "headline": "Houthis strike Saudi Red Sea ports as attacks escalate",
+          "headline": "Houthis hit Saudi Red Sea ports as attacks intensify",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "One killed as attack hits Saudi Jazan refinery",
+          "headline": "Houthi strike kills Nepali worker at Saudi Jazan refinery",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Israeli strike kills Hamas official, wife and children",
+          "headline": "Israeli strike kills Hamas official and his wife and children",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Israeli strikes kill 10 in Gaza despite ceasefire",
+          "headline": "Israeli strikes kill 10 in Gaza; third Hamas figure dies in days",
           "source": "AP"
         },
         {
           "claim": false,
-          "headline": "Winter rains threaten 1,000 Gaza shelter sites",
+          "headline": "Winter rain endangers 1,000 Gaza shelter sites",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Pakistan, Saudi and Turkey meet in Islamabad on defence pact",
+          "headline": "Pakistan, Saudi Arabia and Turkey discuss defence pact in Islamabad",
           "source": "Reuters"
         },
         {
           "claim": false,
-          "headline": "Qatar and Egypt discuss Gaza ceasefire and security",
+          "headline": "Qatar, Egypt hold Gaza ceasefire and security talks",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Houthis advance to within 60km of Aden",
+          "headline": "Houthis move to within 60km of Aden",
           "source": "AP"
         }
       ]
@@ -165,37 +180,37 @@
       "stories": [
         {
           "claim": false,
-          "headline": "RSF drone strikes kill 19 in Sudan's Blue Nile state",
+          "headline": "RSF drone attacks kill 19 in Sudan's Blue Nile state",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "DR Congo Ebola cases pass 12,000 as war disrupts response",
+          "headline": "DR Congo Ebola outbreak: 12,021 cases, 5,904 dead",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Kenya court halts US-backed Ebola quarantine site",
+          "headline": "Kenyan court blocks US-backed Ebola quarantine site",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Guinea orders capital clean-up after deadly dump collapse",
+          "headline": "Guinea orders capital clean-up after fatal dump collapse",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Ramaphosa wins court bid to end impeachment threat",
+          "headline": "Ramaphosa wins court case to end impeachment threat",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Cheaper HIV prevention jab reaches Africa",
+          "headline": "Lower-cost HIV prevention injection arrives in Africa",
           "source": "BBC"
         },
         {
           "claim": true,
-          "headline": "More than 300 Russians killed backing Mali's junta",
+          "headline": "Over 300 Russians reported killed supporting Mali junta",
           "source": "Guardian"
         }
       ]
@@ -205,23 +220,28 @@
       "stories": [
         {
           "claim": false,
-          "headline": "Argentina bars central bank from printing money",
+          "headline": "Argentina bans central bank money printing",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Mexico seeks US talks over suspected SpaceX debris",
+          "headline": "Mexico seeks talks with US on suspected SpaceX debris",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Teen's death raises questions over Colombia crackdown",
+          "headline": "Teen's death prompts questions on Colombia crackdown",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "US and Qatar to help Venezuela clear bank arrears",
+          "headline": "US, Qatar to help Venezuela settle bank arrears",
           "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Venezuela plans repeal of law barring opposition from office",
+          "source": "BBC"
         }
       ]
     },
@@ -230,43 +250,48 @@
       "stories": [
         {
           "claim": false,
-          "headline": "Myanmar defies parts of ICJ genocide ruling",
+          "headline": "Myanmar defies elements of ICJ genocide ruling",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "Nine hurt, three critical, in Bangkok refinery blast",
+          "headline": "Bangkok refinery blast injures nine, three critically",
           "source": "BBC"
         },
         {
           "claim": false,
-          "headline": "13 dead, 13 missing in flooded Indonesia gold mine",
+          "headline": "Flooded Indonesian gold mine leaves 13 dead, 13 missing",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Duterte's ICC trial to open on Monday",
+          "headline": "Duterte ICC trial starts Monday",
           "source": "Reuters"
         },
         {
           "claim": false,
-          "headline": "NZ coalition falls one seat short of majority",
+          "headline": "NZ coalition has 65 of 130 seats; kingmaker party to decide",
           "source": "Reuters"
         },
         {
           "claim": false,
-          "headline": "Australia orders LNG exporters to keep 20% at home",
+          "headline": "Australia tells LNG exporters to retain 20% at home",
           "source": "Reuters"
         },
         {
           "claim": false,
-          "headline": "Kim vows more nuclear weapons, spurns Trump offer",
+          "headline": "Kim pledges more nuclear arms, rejects Trump offer",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Hasina's planned return puts Bangladesh on edge",
+          "headline": "Bangladesh on edge over Hasina's planned return",
           "source": "Reuters"
+        },
+        {
+          "claim": false,
+          "headline": "Karachi building collapse kills eight; 10 missing",
+          "source": "AP"
         }
       ]
     },
@@ -275,18 +300,23 @@
       "stories": [
         {
           "claim": false,
-          "headline": "Senegal confirmed AFCON champions after CAS ruling",
+          "headline": "CAS ruling confirms Senegal as AFCON champions",
           "source": "Al Jazeera"
         },
         {
           "claim": false,
-          "headline": "Sinner out of Australian Open 2027 with knee injury",
+          "headline": "Knee injury rules Sinner out of 2027 Australian Open",
           "source": "Daily Jagran"
         },
         {
           "claim": false,
-          "headline": "No sanctions in Cricket Australia sandpapergate probe",
+          "headline": "Cricket Australia sandpapergate inquiry brings no sanctions",
           "source": "BBC"
+        },
+        {
+          "claim": false,
+          "headline": "Brent approaches $98, set for first weekly rise in four weeks",
+          "source": "Reuters"
         }
       ]
     }
